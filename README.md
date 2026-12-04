@@ -1,119 +1,77 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00DBDE&height=220&section=header&text=PARTH%20JADVANI&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Creative%20Frontend%20Developer&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=blur&color=gradient&customColorList=12,20,24,30&height=120&section=header&text=MY%20DIGITAL%20UNIVERSE&fontSize=32&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=00DBDE&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Parth+Jadvani+%F0%9F%91%8B;React.js+%26+Next.js+Developer;3%2B+Years+of+Building+for+the+Web;Turning+Ideas+Into+Digital+Experiences" />
+<h2>🌌 TECH STACK & CREATIVE TOOLKIT</h2>
 
-<br/><br/>
-
-<a href="https://github.com/ParthJadvani001">
-<img src="https://img.shields.io/badge/GitHub-ParthJadvani001-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<img src="https://img.shields.io/badge/Experience-3%2B%20Years-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Focus-Frontend%20Development-00C9A7?style=for-the-badge" />
-
-</div>
-
----
-
-<h2 align="center">🌈 ABOUT ME</h2>
-
-<div align="center">
-
-### Building Digital Experiences That Matter.
-
-I'm **Parth Jadvani**, a passionate Frontend Developer with **3+ years of experience** specializing in React.js and Next.js.
-
-I love transforming creative ideas into beautiful, interactive, responsive and high-performance web experiences.
-
-</div>
+<p>
+  <b>✦ Turning imagination into interactive experiences ✦</b>
+</p>
 
 <br/>
 
-- ⚡ 3+ Years of Frontend Development Experience
-- ⚛️ React.js & Next.js Enthusiast
-- 🎨 UI/UX Focused Development
-- 🚀 Performance & Optimization Lover
-- 🧩 Clean, Reusable & Scalable Code
-- 🌍 Always Exploring New Technologies
+<table align="center">
+<tr>
+<td align="center" width="50%" bgcolor="#17142B">
 
----
+<h2>⚛️ FRONTEND DEVELOPMENT</h2>
+<p><i>Where creativity meets code</i></p>
 
-<h2 align="center">💎 MY TECH UNIVERSE</h2>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js&theme=dark" />
 
-<div align="center">
+<br/>
 
-### Frontend & Languages
+<img src="https://skillicons.dev/icons?i=tailwind,styledcomponents,bootstrap&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" />
+<br/>
 
-<br/><br/>
-
-### Styling & UI
-
-<img src="https://skillicons.dev/icons?i=tailwind,bootstrap,sass,materialui" />
+<img src="https://skillicons.dev/icons?i=materialui,css,html&theme=dark" />
 
 <br/><br/>
 
-### Tools & Workflow
+<img src="https://img.shields.io/badge/ANT%20DESIGN-0170FE?style=for-the-badge&logo=antdesign&logoColor=white" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm" />
+</td>
 
-</div>
+<td align="center" width="50%" bgcolor="#101E2E">
 
----
+<h2>🧰 TOOLS & PLATFORMS</h2>
+<p><i>My everyday creative arsenal</i></p>
 
-<h2 align="center">⚡ WHAT I BRING TO THE TABLE</h2>
+<img src="https://skillicons.dev/icons?i=graphql,figma,xd,git&theme=dark" />
 
-<div align="center">
+<br/>
 
-| 💡 Expertise | 🚀 Focus |
-|:---|:---|
-| Next.js | Modern Web Applications |
-| React.js | Component-Based Architecture |
-| TypeScript | Type-Safe Development |
-| JavaScript | Interactive Experiences |
-| Tailwind CSS | Responsive UI Design |
-| API Integration | Dynamic Data Experiences |
-| Performance | Optimized Web Applications |
-
-</div>
-
----
-
-<h2 align="center">🎯 MY DEVELOPER MINDSET</h2>
-
-<div align="center">
-
-✨ Design with creativity.
-
-⚡ Develop with precision.
-
-🧠 Think beyond the ordinary.
-
-🚀 Build for the future.
-
-</div>
-
----
-
-<h2 align="center">🤝 LET'S CONNECT</h2>
-
-<div align="center">
-
-<a href="https://github.com/ParthJadvani001">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Code-181717?style=for-the-badge&logo=github" />
-</a>
+<img src="https://skillicons.dev/icons?i=github,vscode&theme=dark" />
 
 <br/><br/>
 
-💬 Always interested in technology, creativity and building something meaningful.
+<img src="https://img.shields.io/badge/REST%20APIs-00C9A7?style=for-the-badge&logo=fastapi&logoColor=white" />
 
-### Thanks for visiting! 💜
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00DBDE,50:E100FF,100:7F00FF&height=120&section=footer" width="100%" />
+<img src="https://img.shields.io/badge/TANSTACK%20QUERY-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24,30&height=4&section=header" width="85%"/>
+
+<h2>💜 MY DEVELOPMENT PHILOSOPHY</h2>
+
+<p>
+  <img src="https://img.shields.io/badge/CLEAN%20CODE-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CREATIVE%20UI-FF1493?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SMART%20SOLUTIONS-00C9A7?style=for-the-badge" />
+</p>
+
+<h3>
+  ✨ Imagine. Design. Develop. Innovate. ✨
+</h3>
 
 </div>

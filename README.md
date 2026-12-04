@@ -1,4 +1,3 @@
-```markdown
 <h1 align="center">Hi 👋, I'm Parth Jadvani</h1>
 
 <h3 align="center">
@@ -68,4 +67,3 @@ I enjoy transforming ideas and designs into beautiful, responsive, and high-perf
   <br/>
   Let's build something amazing together. 🚀
 </p>
-```

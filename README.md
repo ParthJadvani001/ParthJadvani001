@@ -51,7 +51,7 @@ Check out my repositories to explore my work and projects.
 
 ### 🤝 Connect With Me
 
-- GitHub: [https://github.com/YOUR_USERNAME](https://github.com/ParthJadvani001)
+- GitHub: https://github.com/ParthJadvani001
 - Email: parth.jadvani001@gmail.com
 
 ---
